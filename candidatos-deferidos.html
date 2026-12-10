@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Relação de candidatos deferidos para a etapa de entrevista — Projeto Professor Tutor 2027.">
+<title>Relação de Candidatos — Professor Tutor 2027</title>
+<style>
+:root{--navy:#12345a;--blue:#1767a8;--blue2:#eaf3fb;--ink:#263548;--muted:#627286;--line:#dce4ed;--bg:#f3f6fa;--green:#18794e;--greenbg:#e8f5ee;--red:#a43b3b;--redbg:#fbeeee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.55}
+.page{max-width:1120px;margin:36px auto;padding:0 22px 48px}
+.hero{background:linear-gradient(125deg,#102f52,#1c5d91);color:#fff;border-radius:18px;padding:38px 40px;position:relative;overflow:hidden;box-shadow:0 12px 30px rgba(18,52,90,.14)}
+.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(255,255,255,.15);border-radius:50%;right:-65px;top:-105px;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#c8e1f6;margin:0 0 10px}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.18;margin:0;max-width:790px;letter-spacing:.1px}
+.subtitle{font-size:16px;color:#e2edf7;margin:14px 0 0;max-width:760px}
+.rule{height:4px;width:74px;background:#75b9e8;border-radius:8px;margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 3px 12px rgba(25,52,80,.035)}
+.stat-icon{width:42px;height:42px;border-radius:12px;background:var(--blue2);display:grid;place-items:center;color:var(--blue);font-size:20px;font-weight:700}
+.stat strong{display:block;font-size:25px;line-height:1.15;color:var(--navy)}
+.stat span{font-size:13px;color:var(--muted)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;margin-top:18px;box-shadow:0 4px 16px rgba(25,52,80,.035)}
+.panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:17px}
+h2{margin:0;color:var(--navy);font-size:21px;line-height:1.25}
+.section-note{margin:5px 0 0;color:var(--muted);font-size:13px}
+.search-wrap{position:relative;margin:18px 0 14px}
+.search-wrap input{width:100%;border:1px solid #cbd7e3;border-radius:10px;padding:14px 15px 14px 43px;font-size:15px;color:var(--ink);outline:none;background:#fbfdff}
+.search-wrap input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(23,103,168,.12)}
+.search-icon{position:absolute;left:15px;top:12px;font-size:19px;color:#718398}
+.results{font-size:13px;color:var(--muted);margin:0 0 10px}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:11px}
+table{width:100%;border-collapse:collapse;min-width:570px}
+thead th{background:#edf3f8;color:#304a65;text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.65px;padding:13px 15px}
+tbody td{padding:11px 15px;border-top:1px solid #e8edf2;font-size:14px}
+tbody tr:nth-child(even){background:#fafbfd}
+tbody tr:hover{background:#f0f6fc}
+.name{font-weight:600;color:#273b50}
+.number{font-variant-numeric:tabular-nums;letter-spacing:.4px;color:#45596e;width:145px}
+.status{display:inline-block;padding:4px 9px;border-radius:20px;font-size:11px;font-weight:700;white-space:nowrap}
+.approved{background:var(--greenbg);color:var(--green)}
+.denied{background:var(--redbg);color:var(--red)}
+.empty{display:none;text-align:center;padding:25px;color:var(--muted)}
+.notice{margin-top:18px;background:#f5f8fc;border:1px solid #dce6f0;border-left:4px solid #347caf;border-radius:10px;padding:17px 19px}
+.notice strong{color:var(--navy)}
+.notice p{margin:7px 0 0;font-size:14px}
+.criteria{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.criterion{border:1px solid var(--line);border-radius:11px;padding:17px;background:#fff}
+.criterion h3{font-size:15px;margin:0 0 8px;color:var(--navy)}
+.criterion p{font-size:13px;margin:0;color:#536477}
+.important{background:#fff8e8;border:1px solid #f0dfb4;border-left:4px solid #c38b20;border-radius:10px;padding:15px 18px;margin-top:14px;font-size:14px}
+details{margin-top:22px;border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:17px 19px;font-weight:700;color:#843838;background:#fffafa;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";font-size:20px;color:#843838}
+details[open] summary:after{content:"−"}
+details .inside{padding:18px}
+.footer{text-align:center;color:#7a8998;font-size:12px;margin-top:25px}
+@media(max-width:700px){.page{margin:18px auto;padding:0 13px 30px}.hero{padding:28px 23px;border-radius:14px}.panel{padding:18px 14px}.stats{gap:9px}.stat{padding:13px 12px;gap:9px}.stat strong{font-size:22px}.stat span{font-size:11px}.stat-icon{width:35px;height:35px}.criteria{grid-template-columns:1fr}.panel-head{display:block}}
+@media print{body{background:#fff}.page{max-width:none;margin:0;padding:0}.hero{background:#12345a!important;print-color-adjust:exact}.search-wrap,details{display:none}.panel,.stat{box-shadow:none}}
+
+/* Destaque e legibilidade das seções */
+.section-title{display:flex;align-items:center;gap:13px}
+.section-title h2{font-size:25px;font-weight:800;letter-spacing:.25px}
+.title-mark{width:40px;height:40px;flex:0 0 40px;border-radius:12px;display:grid;place-items:center;font-size:23px;font-weight:800}
+.approved-title .title-mark{background:#dff3e8;color:#12633f}
+.approved-title .section-note{font-size:14px;color:#45596e;margin-top:5px}
+.denied-summary{display:flex;align-items:center;gap:13px;color:#8e2929}
+.denied-summary .title-mark{background:#f9e1e1;color:#9b3030}
+.denied-summary strong{display:block;font-size:17px;letter-spacing:.2px}
+.denied-summary small{display:block;font-size:13px;font-weight:600;color:#704747;margin-top:3px}
+.requirements-panel{border:1px solid #cbd9e7;background:#fff}
+.requirements-heading{display:flex;align-items:center;gap:13px;padding-bottom:17px;border-bottom:2px solid #d7e3ee;margin-bottom:18px}
+.requirements-heading h2{font-size:23px;font-weight:800;color:#102f52;letter-spacing:.2px}
+.requirements-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:12px;background:#dcecf9;color:#155b91;font-size:25px;font-weight:800}
+.notice{background:#edf5fc;border:1px solid #b9d1e5;border-left:5px solid #1767a8;padding:19px 21px}
+.notice-label{display:block;font-size:16px;letter-spacing:.3px;color:#123b63}
+.notice p{font-size:15.5px;line-height:1.7;color:#243b52;font-weight:500}
+.formation-heading{font-size:16px;font-weight:800;letter-spacing:.25px;color:#173e64;margin:22px 0 12px}
+.criteria{gap:16px}
+.criterion{padding:20px;background:#fbfdff;border:1px solid #c5d5e4;border-top:4px solid #2878b5}
+.criterion-b{border-top-color:#647d98}
+.criterion h3{font-size:16px;font-weight:800;color:#123b63;margin-bottom:10px}
+.criterion p{font-size:14.5px;line-height:1.7;color:#263f57;font-weight:500}
+.important{background:#fff6e4;border:1px solid #e9ce91;border-left:5px solid #bd8215;padding:17px 20px;color:#493719;font-size:15px;line-height:1.65}
+.important strong{color:#714900}
+details{border:1px solid #e4bcbc;box-shadow:0 3px 12px rgba(110,35,35,.06)}
+summary{background:#fff4f4;padding:19px 20px}
+summary:after{font-size:23px}
+@media(max-width:700px){
+ .section-title h2{font-size:21px}
+ .requirements-heading h2{font-size:19px}
+ .notice p,.criterion p{font-size:14px}
+ .denied-summary strong{font-size:14px}
+}
+
+</style>
+</head>
+<body>
+<main class="page">
+<header class="hero">
+<p class="kicker">Processo seletivo • 2027</p>
+<h1>Relação de Candidatos Deferidos para a Etapa de Entrevista</h1>
+<p class="subtitle">Projeto Professor Tutor — Anos Finais do Ensino Fundamental</p>
+<div class="rule"></div>
+</header>
+
+<section class="stats" aria-label="Resumo da relação">
+<div class="stat"><div class="stat-icon">✓</div><div><strong>69</strong><span>Candidatos deferidos</span></div></div>
+<div class="stat"><div class="stat-icon">i</div><div><strong>7</strong><span>Candidatos indeferidos</span></div></div>
+</section>
+
+<section class="panel">
+<div class="panel-head">
+<div class="section-title approved-title"><span class="title-mark">✓</span><div><h2>CANDIDATOS DEFERIDOS</h2><p class="section-note">Consulte a relação pelo nome ou número de inscrição.</p></div></div>
+</div>
+<div class="search-wrap"><span class="search-icon">⌕</span><input id="searchApproved" type="search" placeholder="Buscar candidato ou número de inscrição..." aria-label="Buscar candidato deferido"></div>
+<p class="results" id="approvedCount">Exibindo 69 candidatos</p>
+<div class="table-wrap">
+<table id="approvedTable">
+<thead><tr><th>Nome do candidato</th><th>Nº de inscrição</th></tr></thead>
+<tbody><tr><td class="name">ALEIZA VAZ DE CAMPOS</td><td class="number">1122612</td></tr>
+<tr><td class="name">ALINE CAETANO DOS SANTOS</td><td class="number">1115588</td></tr>
+<tr><td class="name">ANA CAROLINA DO PRADO AMARO</td><td class="number">1111776</td></tr>
+<tr><td class="name">ANDRESA MARIA DOS SANTOS PEIXOTO</td><td class="number">1113868</td></tr>
+<tr><td class="name">ANELISE ZARONI PINTO E SILVA</td><td class="number">1105883</td></tr>
+<tr><td class="name">ATHAIRES OLIVIA DAMAZIO</td><td class="number">1122399</td></tr>
+<tr><td class="name">BERENICE PADUA FERREIRA DE ARAUJO</td><td class="number">1109135</td></tr>
+<tr><td class="name">CARMINA FLAVIA DOS REIS MONTEIRO</td><td class="number">1115380</td></tr>
+<tr><td class="name">CASSIANA DOMINGOS ROSA</td><td class="number">1118263</td></tr>
+<tr><td class="name">CLAUDINEI DE LIMA GONCALVES JUNIOR</td><td class="number">1108089</td></tr>
+<tr><td class="name">CLAUDINEIA VICENTE DE ALMEIDA</td><td class="number">1117985</td></tr>
+<tr><td class="name">CLEONICE DAS GRACAS GALINDO</td><td class="number">1117548</td></tr>
+<tr><td class="name">CONCEICAO APARECIDA LIMA BERNARDES DOMINGOS</td><td class="number">1106699</td></tr>
+<tr><td class="name">DANIEL GALVAO SAMPAIO</td><td class="number">1105861</td></tr>
+<tr><td class="name">DANIEL RODRIGO MONTEIRO DE OLIVEIRA</td><td class="number">1117337</td></tr>
+<tr><td class="name">DANIELA APARECIDA DOS SANTOS DE PAIVA</td><td class="number">1113637</td></tr>
+<tr><td class="name">EDILENE NASCIMENTO DA SILVA RODRIGUES</td><td class="number">1117906</td></tr>
+<tr><td class="name">ELAINE CRISTINA MONTEIRO ZACCARO</td><td class="number">1107848</td></tr>
+<tr><td class="name">ELCIO CARLOS DE SOUZA</td><td class="number">1121467</td></tr>
+<tr><td class="name">ELIS REGINA CAMPOS MOURA DE OLIVEIRA</td><td class="number">1113485</td></tr>
+<tr><td class="name">ELISABETE BROCA DOS SANTOS</td><td class="number">1113651</td></tr>
+<tr><td class="name">ERIKA APARECIDA GONCALVES NEVES</td><td class="number">1112385</td></tr>
+<tr><td class="name">FABIANA COSTA DE SANTA BARBARA</td><td class="number">1114441</td></tr>
+<tr><td class="name">FABIANA MARIA BASILIO</td><td class="number">1114726</td></tr>
+<tr><td class="name">FABIO MARCONDES</td><td class="number">1113689</td></tr>
+<tr><td class="name">FRANCINE HELENA DA SILVA ROSARIO PEDROZO</td><td class="number">1113632</td></tr>
+<tr><td class="name">GABRIELA DE CARVALHO SETTE</td><td class="number">1108850</td></tr>
+<tr><td class="name">GISELE APARECIDA DA GUIA VIEIRA</td><td class="number">1110840</td></tr>
+<tr><td class="name">ISABELA MAYARA ROCHA DA COSTA</td><td class="number">1108909</td></tr>
+<tr><td class="name">JESSICA PAULA DE FRANCA SAMPAIO</td><td class="number">1113503</td></tr>
+<tr><td class="name">JONATHAN LIMA DE ANDRADE</td><td class="number">1122919</td></tr>
+<tr><td class="name">JORGE ERIK RIBEIRO</td><td class="number">1110000</td></tr>
+<tr><td class="name">JUCIARA DOS SANTOS LEANDRO DE OLIVEIRA</td><td class="number">1115610</td></tr>
+<tr><td class="name">KARINE SENDRETTI COTRIM</td><td class="number">1122693</td></tr>
+<tr><td class="name">LEONARDO MATIAS DOS SANTOS</td><td class="number">1117323</td></tr>
+<tr><td class="name">LERYANNE CRISTTINY CAPELLARI MONTEIRO DE OLIVEIRA</td><td class="number">1123733</td></tr>
+<tr><td class="name">LETICIA CARLOS COELHO</td><td class="number">1115933</td></tr>
+<tr><td class="name">LIVIA OLIVEIRA MONTEIRO</td><td class="number">1119356</td></tr>
+<tr><td class="name">LUANA ALVES DINIZ DIAS MARIANO</td><td class="number">1109221</td></tr>
+<tr><td class="name">LUCIA HELENA FERRARI DA SILVA</td><td class="number">1113611</td></tr>
+<tr><td class="name">LUCIANA FERRER PEREIRA</td><td class="number">1107860</td></tr>
+<tr><td class="name">MARIA DE FATIMA TAVARES DE ASSIS DA SILVA</td><td class="number">1122652</td></tr>
+<tr><td class="name">MARILITA VENUTO FELIX DE PADUA</td><td class="number">1118890</td></tr>
+<tr><td class="name">MARILUCI RIBEIRO DOS SANTOS SILVA</td><td class="number">1113467</td></tr>
+<tr><td class="name">MATHEUS CUSTODIO SOUZA</td><td class="number">1118151</td></tr>
+<tr><td class="name">NADILSON ALVES DOS SANTOS</td><td class="number">1112628</td></tr>
+<tr><td class="name">NATHALIA VIEIRA DE CASTRO</td><td class="number">1110652</td></tr>
+<tr><td class="name">PAULA MARIA DOS SANTOS ASSIS</td><td class="number">1108628</td></tr>
+<tr><td class="name">PAULO VITOR TRESOLDI YANO</td><td class="number">1116566</td></tr>
+<tr><td class="name">RAFAELA MONTEIRO TOLEDO</td><td class="number">1117939</td></tr>
+<tr><td class="name">RAYZA ROBERTA DE SIQUEIRA</td><td class="number">1105237</td></tr>
+<tr><td class="name">REGINA CELIA MONTEIRO ALMEIDA DE PAULA</td><td class="number">1115349</td></tr>
+<tr><td class="name">RENATA PAULA VIEIRA</td><td class="number">1108568</td></tr>
+<tr><td class="name">RENATO GONCALVES DE SOUZA</td><td class="number">1118784</td></tr>
+<tr><td class="name">ROSEMEIRE JOFRE BRANDAO</td><td class="number">1123503</td></tr>
+<tr><td class="name">SANDRA PEREIRA DA SILVA CAETANO</td><td class="number">1113833</td></tr>
+<tr><td class="name">SARA OLIVEIRA LIMA FERREIRA</td><td class="number">1120032</td></tr>
+<tr><td class="name">SHEILA PATRICIA DE SOUZA GUIDA AZEVEDO</td><td class="number">1116212</td></tr>
+<tr><td class="name">THAILAINE GOMES MENDES ALMEIDA</td><td class="number">1114888</td></tr>
+<tr><td class="name">TIAGO GOMES MOREIRA</td><td class="number">1119709</td></tr>
+<tr><td class="name">TIAGO ROBERTO DE SOUZA E SILVA</td><td class="number">1114015</td></tr>
+<tr><td class="name">UALLAS LUCIANO ANTELANTE DA SILVA</td><td class="number">1122824</td></tr>
+<tr><td class="name">URSULA RODRIGUES ALVES ANDRADE</td><td class="number">1119108</td></tr>
+<tr><td class="name">VALERIA AUGUSTA JOFRE DA SILVA</td><td class="number">1108596</td></tr>
+<tr><td class="name">VALTER ROGERIO DIAS</td><td class="number">1110452</td></tr>
+<tr><td class="name">VANESSA DOS REIS FAGUNDES MONTEIRO</td><td class="number">1116254</td></tr>
+<tr><td class="name">VANESSA FERNANDA LOPES LUCAS SOARES</td><td class="number">1120320</td></tr>
+<tr><td class="name">VITOR JUNIO SOUSA ROSA</td><td class="number">1119257</td></tr>
+<tr><td class="name">VIVIANE CRISTINA FERRAZ PEREIRA</td><td class="number">1119558</td></tr></tbody>
+</table>
+<div class="empty" id="approvedEmpty">Nenhum candidato encontrado.</div>
+</div>
+</section>
+
+<section class="panel requirements-panel">
+<div class="requirements-heading"><span class="requirements-icon">§</span><h2>REQUISITOS PARA ATRIBUIÇÃO DAS AULAS</h2></div>
+<div class="notice">
+<strong class="notice-label">OBSERVAÇÃO</strong>
+<p>A efetiva atribuição das aulas estará condicionada ao atendimento dos requisitos previstos na Resolução SEDUC nº 3, de 13 de janeiro de 2026; na Resolução SEDUC nº 18, de 4 de fevereiro de 2026; na Resolução SEDUC nº 116, de 1º de dezembro de 2026; e na Portaria do Subsecretário da Subsecretaria Pedagógica, de 2 de dezembro de 2026.</p>
+</div>
+<p class="formation-heading">QUANTO À FORMAÇÃO, SERÃO CONSIDERADAS:</p>
+<div class="criteria">
+<div class="criterion criterion-a"><h3>LISTA A — PREFERENCIAL</h3><p>Curso Normal Superior, Licenciatura em Pedagogia, Habilitação Específica para o Magistério (HEM) ou Curso Normal de Nível Médio, Licenciatura em Educação do Campo com habilitação para Docência nos Anos Iniciais ou Programa Especial de Formação Pedagógica de nível superior com habilitação para o Magistério nos Anos Iniciais.</p></div>
+<div class="criterion criterion-b"><h3>LISTA B — EXCEPCIONAL</h3><p>Para Língua Portuguesa, docentes habilitados ou autorizados no componente. Para Matemática, docentes habilitados em Matemática ou em componente da área de Ciências da Natureza e, na ausência de habilitados, docentes autorizados nesses componentes, observada a ordem prevista no edital.</p></div>
+</div>
+<div class="important"><strong>Importante:</strong> Os candidatos da Lista B somente poderão ter aulas atribuídas após esgotados os candidatos qualificados da Lista A, no âmbito da URE.</div>
+</section>
+
+<details>
+<summary><span class="denied-summary"><span class="title-mark">!</span><span><strong>CANDIDATOS INDEFERIDOS PARA A ETAPA DE ENTREVISTA</strong><small>7 candidatos relacionados</small></span></span></summary>
+<div class="inside">
+<p class="section-note" style="margin:0 0 14px">Relação apresentada no documento de referência.</p>
+<div class="table-wrap">
+<table id="deniedTable">
+<thead><tr><th>Nome do candidato</th><th>Nº de inscrição</th></tr></thead>
+<tbody><tr><td class="name">DANIELA HILARIO DOMINGOS</td><td class="number">1113143</td></tr>
+<tr><td class="name">DIOGO FRANCISCO MARIANO</td><td class="number">1110923</td></tr>
+<tr><td class="name">ALEXANDRE SOARES DE OLIVEIRA</td><td class="number">1121733</td></tr>
+<tr><td class="name">LIDIANE DE CARVALHO CAMPOS</td><td class="number">1114246</td></tr>
+<tr><td class="name">PEDRITA DA SILVA CAMPOS DELFINO GOMES</td><td class="number">1115348</td></tr>
+<tr><td class="name">SAMANTA DE FATIMA FERNANDES DIAS</td><td class="number">1109921</td></tr>
+<tr><td class="name">SERGIO LUIS DA SILVA</td><td class="number">1114609</td></tr></tbody>
+</table>
+</div>
+<div class="notice"><strong>Observação:</strong><p>Os candidatos indeferidos não foram incluídos na relação por terem indicado, no ato da inscrição, unidades escolares que não foram contempladas com o Projeto Professor Tutor – Anos Finais 2027.</p></div>
+</div>
+</details>
+<footer class="footer">Projeto Professor Tutor — Anos Finais do Ensino Fundamental • 2027</footer>
+</main>
+<script>
+(function(){
+ const input=document.getElementById('searchApproved');
+ const rows=Array.from(document.querySelectorAll('#approvedTable tbody tr'));
+ const count=document.getElementById('approvedCount');
+ const empty=document.getElementById('approvedEmpty');
+ input.addEventListener('input',function(){
+   const term=this.value.trim().toLocaleLowerCase('pt-BR');
+   let visible=0;
+   rows.forEach(function(row){
+     const match=row.textContent.toLocaleLowerCase('pt-BR').includes(term);
+     row.style.display=match?'':'none';
+     if(match) visible++;
+   });
+   count.textContent='Exibindo '+visible+' de 69 candidatos';
+   empty.style.display=visible?'none':'block';
+ });
+})();
+</script>
+</body>
+</html>
