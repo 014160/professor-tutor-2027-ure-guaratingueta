@@ -107,8 +107,8 @@ summary:after{font-size:23px}
 </header>
 
 <section class="stats" aria-label="Resumo da relação">
-<div class="stat"><div class="stat-icon">✓</div><div><strong>69</strong><span>Candidatos deferidos</span></div></div>
-<div class="stat"><div class="stat-icon">i</div><div><strong>7</strong><span>Candidatos indeferidos</span></div></div>
+<div class="stat"><div class="stat-icon">✓</div><div><strong>70</strong><span>Candidatos deferidos</span></div></div>
+<div class="stat"><div class="stat-icon">i</div><div><strong>8</strong><span>Candidatos indeferidos</span></div></div>
 </section>
 
 <section class="panel">
@@ -116,11 +116,12 @@ summary:after{font-size:23px}
 <div class="section-title approved-title"><span class="title-mark">✓</span><div><h2>CANDIDATOS DEFERIDOS</h2><p class="section-note">Consulte a relação pelo nome ou número de inscrição.</p></div></div>
 </div>
 <div class="search-wrap"><span class="search-icon">⌕</span><input id="searchApproved" type="search" placeholder="Buscar candidato ou número de inscrição..." aria-label="Buscar candidato deferido"></div>
-<p class="results" id="approvedCount">Exibindo 69 candidatos</p>
+<p class="results" id="approvedCount">Exibindo 70 candidatos</p>
 <div class="table-wrap">
 <table id="approvedTable">
 <thead><tr><th>Nome do candidato</th><th>Nº de inscrição</th></tr></thead>
-<tbody><tr><td class="name">ALEIZA VAZ DE CAMPOS</td><td class="number">1122612</td></tr>
+<tbody>
+<tr><td class="name">ALEIZA VAZ DE CAMPOS</td><td class="number">1122612</td></tr>
 <tr><td class="name">ALINE CAETANO DOS SANTOS</td><td class="number">1115588</td></tr>
 <tr><td class="name">ANA CAROLINA DO PRADO AMARO</td><td class="number">1111776</td></tr>
 <tr><td class="name">ANDRESA MARIA DOS SANTOS PEIXOTO</td><td class="number">1113868</td></tr>
@@ -148,6 +149,7 @@ summary:after{font-size:23px}
 <tr><td class="name">FRANCINE HELENA DA SILVA ROSARIO PEDROZO</td><td class="number">1113632</td></tr>
 <tr><td class="name">GABRIELA DE CARVALHO SETTE</td><td class="number">1108850</td></tr>
 <tr><td class="name">GISELE APARECIDA DA GUIA VIEIRA</td><td class="number">1110840</td></tr>
+<tr><td class="name">ISABEL MARIA APARECIDA INACIO</td><td class="number">1113197</td></tr>
 <tr><td class="name">ISABELA MAYARA ROCHA DA COSTA</td><td class="number">1108909</td></tr>
 <tr><td class="name">JESSICA PAULA DE FRANCA SAMPAIO</td><td class="number">1113503</td></tr>
 <tr><td class="name">JONATHAN LIMA DE ANDRADE</td><td class="number">1122919</td></tr>
@@ -188,7 +190,8 @@ summary:after{font-size:23px}
 <tr><td class="name">VANESSA DOS REIS FAGUNDES MONTEIRO</td><td class="number">1116254</td></tr>
 <tr><td class="name">VANESSA FERNANDA LOPES LUCAS SOARES</td><td class="number">1120320</td></tr>
 <tr><td class="name">VITOR JUNIO SOUSA ROSA</td><td class="number">1119257</td></tr>
-<tr><td class="name">VIVIANE CRISTINA FERRAZ PEREIRA</td><td class="number">1119558</td></tr></tbody>
+<tr><td class="name">VIVIANE CRISTINA FERRAZ PEREIRA</td><td class="number">1119558</td></tr>
+</tbody>
 </table>
 <div class="empty" id="approvedEmpty">Nenhum candidato encontrado.</div>
 </div>
@@ -209,13 +212,13 @@ summary:after{font-size:23px}
 </section>
 
 <details>
-<summary><span class="denied-summary"><span class="title-mark">!</span><span><strong>CANDIDATOS INDEFERIDOS PARA A ETAPA DE ENTREVISTA</strong><small>7 candidatos relacionados</small></span></span></summary>
+<summary><span class="denied-summary"><span class="title-mark">!</span><span><strong>CANDIDATOS INDEFERIDOS PARA A ETAPA DE ENTREVISTA</strong><small>8 candidatos relacionados</small></span></span></summary>
 <div class="inside">
 <p class="section-note" style="margin:0 0 14px">Relação apresentada no documento de referência.</p>
 <div class="table-wrap">
 <table id="deniedTable">
 <thead><tr><th>Nome do candidato</th><th>Nº de inscrição</th></tr></thead>
-<tbody><tr><td class="name">DANIELA HILARIO DOMINGOS</td><td class="number">1113143</td></tr>
+<tbody><tr><td class="name">CHRISTIANE ELIAS TONELLO</td><td class="number">1121709</td></tr><tr><td class="name">DANIELA HILARIO DOMINGOS</td><td class="number">1113143</td></tr>
 <tr><td class="name">DIOGO FRANCISCO MARIANO</td><td class="number">1110923</td></tr>
 <tr><td class="name">ALEXANDRE SOARES DE OLIVEIRA</td><td class="number">1121733</td></tr>
 <tr><td class="name">LIDIANE DE CARVALHO CAMPOS</td><td class="number">1114246</td></tr>
@@ -243,7 +246,7 @@ summary:after{font-size:23px}
      row.style.display=match?'':'none';
      if(match) visible++;
    });
-   count.textContent='Exibindo '+visible+' de 69 candidatos';
+   count.textContent='Exibindo '+visible+' de 70 candidatos';
    empty.style.display=visible?'none':'block';
  });
 })();
